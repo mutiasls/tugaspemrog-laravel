@@ -1,10 +1,11 @@
 <?php
-
+// Daftar rute utama aplikasi web
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\EvaluasiAkademikController;
 use App\Http\Controllers\LaporanElektronikController;
 use App\Http\Controllers\InventarisLabAuditController;
 use App\Http\Controllers\AuditKeamananController;
+// Akhir daftar rute
 
 Route::get('/perpus/katalog-api', function () {
     return view('perpus_katalog_api');
