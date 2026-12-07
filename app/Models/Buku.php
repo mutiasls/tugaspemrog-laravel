@@ -6,6 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Buku extends Model
 {
+    protected $connection = 'mysql_p15';
     protected $table = 'bukus';
 
     protected $fillable = [

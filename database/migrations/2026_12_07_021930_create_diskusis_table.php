@@ -11,7 +11,7 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('diskusis', function (Blueprint $table) {
+        Schema::connection('mysql_p19')->create('diskusis', function (Blueprint $table) {
             $table->id();
             $table->string('pengirim');
             $table->text('isi_diskusi');

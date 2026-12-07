@@ -11,7 +11,7 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('mahasiswas', function (Blueprint $table) {
+        Schema::connection('mysql_p19')->create('mahasiswas', function (Blueprint $table) {
             $table->id();
             $table->string('nim')->unique();
             $table->string('nama');
