@@ -1,5 +1,5 @@
 <?php
-
+// Daftar rute utama aplikasi web
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\EvaluasiAkademikController;
 use App\Http\Controllers\LaporanElektronikController;
