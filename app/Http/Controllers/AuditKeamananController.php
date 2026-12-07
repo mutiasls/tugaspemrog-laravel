@@ -1,5 +1,6 @@
 <?php
 
+// Audit Keamanan Web (Tugas 19.5): Terverifikasi Anti-XSS & Anti-SQL Injection
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
